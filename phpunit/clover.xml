@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1797276124">
-  <project timestamp="1797276124">
+<coverage generated="1797458840">
+  <project timestamp="1797458840">
     <file name="/home/runner/work/wp-module-global-ctb/wp-module-global-ctb/bootstrap.php">
       <line num="13" type="stmt" count="0"/>
       <line num="14" type="stmt" count="0"/>
